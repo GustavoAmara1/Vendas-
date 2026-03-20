@@ -1,2 +1,15 @@
-# Vendas-
-Sistema de vendas em Python com seleção de produtos, controle de quantidades e cálculo do valor total da compra. Utiliza estruturas condicionais e de repetição para simular um fluxo simples de atendimento.
+# Sistema de Vendas em Python
+
+Aplicação simples de vendas desenvolvida em Python.
+
+## Funcionalidades
+- Seleção de produtos
+- Controle de quantidade
+- Cálculo do valor total
+- Resumo da compra
+
+## Tecnologias
+- Python
+
+## Objetivo
+Praticar lógica de programação, estruturas de repetição e simulação de sistemas de vendas.
